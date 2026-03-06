@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table {
+  font-family: arial, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td, th {
+  border: 1px solid #040000;
+  text-align: left;
+  padding: 8px;
+}
+
+tr:nth-child(odd) {
+  background-color: #db1640;
+}
+</style>
+</head>
+<body>
+
+<body style="background-color:#d0e9e8;">
+
+<h1>Class Traditional cuisine</h1>
+<h2>Summary of Dish</h2>
+<table>
+  <tr>
+    <th>Dish Name</th>
+    <th>Country</th>
+    <th>Main Ingredient</th>
+  </tr>
+  <tr>
+    <td>Malatang</td>
+    <td>China</td>
+    <td>Mala hot pot sauce</td>
+  </tr>
+</table>
+
+<hr>
+
+<h1 style="color:#db1640;">Malatang</h1>
+<p>Malatang is a popular Chinese street food. It is a customizable soup where you can add meat, vegetables, noodles, and tofu from a buffet, which are then quickly boiled in a spicy, numbing broth flavored with Sichuan peppercorns, chili, and garlic.</p>
+
+<h2>Ingredients:</h2>
+<h4 style="color:#ee4799;"><ul>
+  <li>Malatang hot pot sauce</li>
+  <li>Meat(Beef, chicken, pork)</li>
+  <li>Chicken broth</li>
+  <li>Seafood</li>
+  <li>Glass Noodles</li>
+  <li>Vegetables and mushrooms</li>
+  <li>Cooking Oil</li>
+</ul></h4> 
+
+<h2>Recipe Steps:</h2>
+<h4 style="color:#0055a6;"><ol>
+  <li>Heat oil in a pot over medium heat. Sauté minced garlic, ginger and green onions until there is a fragrance.</li>
+  <li>Add 2 spoons of malatang hot pot sauce to the pot and stir-fry for 1 minute until the oil turns red.</li>
+  <li>Pour in 3–4 cups of chicken broth.</li>
+  <li>Add ingredients starting with harder items like potatoes and fish balls, then meat, and lastly leafy vegetables and noodles.</li>
+  <li>Let everything simmer for 5–10 minutes until all the ingredients are fully cooked.</li>
+  <li>Serve in a bowl</li>
+</ol></h4>
+
+</body>
+</html>
