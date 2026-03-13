@@ -1,6 +1,64 @@
 <!DOCTYPE html>
 <html>
 <head>
+<body>
+<h1>Portfolio:</h1>
+
+<hr>
+
+<h2>About Me:</h2>
+    <p>My name is Aisha Saleh. I'm 13 years old and I live in Incheon, Songdo. My hobbies are crafting things and playing many instruments. In the future, I want to be a fashion deisgner or an actress.</p>
+
+<h2>My Goals:</h2>
+    <ul>
+        <li>Achieve better grades in school</li>
+        <li>Learn more coding languages</li>
+        <li>Improving concentration on work</li>
+        <li>Practice learning more words and improve grammar</li>
+    </ul>
+
+<h2>My Best Work:</h2>
+    <ul>
+        <li>Participating in Speech Competetion</li>
+        <li>Coding an AI chatbot</li>
+        <li>Engineering and designing hydraulic claw machine</li>
+    </ul>
+
+<h2>Skills and Strengths:</h2>
+    <ul>
+        <li>Communicating with others</li>
+        <li>Fast typing skills</li>
+        <li>Solving problems</li>
+        <li>Understanding lessons</li>
+    </ul>
+
+<h2>Challenges and Growth:</h2>
+    <ul>
+        <li>Submitting assignments on time</li>
+        <li>Focusing on work</li>
+        <li>Learning different coding languages</li>
+        <li>Improve grammar</li>
+    </ul>
+
+<h2>My Hobbies:</h2>
+    <ul>
+        <li>Making and designing items</li>
+        <li>Playing sports</li>
+        <li>Drawing and sketching</li>
+        <li>Going outdoors</li>
+    </ul>
+
+<h2>Future Plans:</h2>
+    <ul>
+        <li>Earn lots of money and fame</li>
+        <li>Become a fashion designer or actress</li>
+        <li>Help people</li>
+    </ul>
+</body>
+
+<!DOCTYPE html>
+<html>
+<head>
 <style>
 table {
   font-family: arial, sans-serif;
@@ -21,48 +79,4 @@ tr:nth-child(odd) {
 </head>
 <body>
 
-<body style="background-color:#d0e9e8;">
-
-<h1>Class Traditional cuisine</h1>
-<h2>Summary of Dish</h2>
-<table>
-  <tr>
-    <th>Dish Name</th>
-    <th>Country</th>
-    <th>Main Ingredient</th>
-  </tr>
-  <tr>
-    <td>Malatang</td>
-    <td>China</td>
-    <td>Mala hot pot sauce</td>
-  </tr>
-</table>
-
-<hr>
-
-<h1 style="color:#db1640;">Malatang</h1>
-<p>Malatang is a popular Chinese street food. It is a customizable soup where you can add meat, vegetables, noodles, and tofu from a buffet, which are then quickly boiled in a spicy, numbing broth flavored with Sichuan peppercorns, chili, and garlic.</p>
-
-<h2>Ingredients:</h2>
-<h4 style="color:#ee4799;"><ul>
-  <li>Malatang hot pot sauce</li>
-  <li>Meat(Beef, chicken, pork)</li>
-  <li>Chicken broth</li>
-  <li>Seafood</li>
-  <li>Glass Noodles</li>
-  <li>Vegetables and mushrooms</li>
-  <li>Cooking Oil</li>
-</ul></h4> 
-
-<h2>Recipe Steps:</h2>
-<h4 style="color:#0055a6;"><ol>
-  <li>Heat oil in a pot over medium heat. Sauté minced garlic, ginger and green onions until there is a fragrance.</li>
-  <li>Add 2 spoons of malatang hot pot sauce to the pot and stir-fry for 1 minute until the oil turns red.</li>
-  <li>Pour in 3–4 cups of chicken broth.</li>
-  <li>Add ingredients starting with harder items like potatoes and fish balls, then meat, and lastly leafy vegetables and noodles.</li>
-  <li>Let everything simmer for 5–10 minutes until all the ingredients are fully cooked.</li>
-  <li>Serve in a bowl</li>
-</ol></h4>
-
-</body>
-</html>
+<body style="background-color:#ccdbfb;">
